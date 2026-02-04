@@ -1,0 +1,2 @@
+# LatihanSoalMethod_1
+
