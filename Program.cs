@@ -54,12 +54,14 @@ string pilihan;
 
 while (true)
 {
+   Console.Clear();
+
     Console.WriteLine($"1. {w1.Nama} menyerang {w2.Nama}");
     Console.WriteLine($"2. {w2.Nama} menyerang {w1.Nama}");
     Console.WriteLine($"3. {w1.Nama} menyembuhkan diri");
     Console.WriteLine($"4. {w2.Nama} menyembuhkan diri");
 
-    Console.WriteLine("\nPilihanmu (1/2/3/4): ");
+    Console.Write("\nPilihanmu (1/2/3/4): ");
     pilihan = Console.ReadLine();
 
     if (pilihan == "1") w1.serang(w2);
@@ -80,16 +82,13 @@ while (true)
             Console.WriteLine($"{w1.Nama} Berhasil dikalahkan!");
             Console.WriteLine($"{w2.Nama} menang!");
         }
+        Console.WriteLine("Permainnan selesai.......\n");
         break;
     }
+
+    Console.ReadLine();
 }
 
-//w1.serang(w2);
-//w2.heal();
-//w2.serang(w1);
-//w1.serang(w2);
-
-Console.WriteLine("Permainnan selesai.......\n");
 w1.status();
 w2.status();
 
